@@ -22,6 +22,7 @@ high-school/grade_11/<stream>/<subject>.json      # stream = natural | social
 high-school/grade_12/<stream>/<subject>.json
 university/freshman/sem1/<stream>/<subject>.json   # stream = natural | social
 university/freshman/sem2/<track>/<subject>.json    # track  = other_natural | pre_engineering
+entrance/grade_<grade>/<subject>.json              # grade  = 9 | 10 | 11 | 12
 ```
 
 `<subject>` is lowercase with spaces replaced by `_` (e.g. `Applied Mathematics` → `applied_mathematics`).
@@ -107,6 +108,23 @@ university/freshman/sem2/<track>/<subject>.json    # track  = other_natural | pr
   ]
 }
 ```
+
+## Entrance exam content
+
+Entrance-exam prep is organised by **grade and subject** (independent of the
+high-school/university tree). Use the **same subject-index schema** as above —
+each entry in `units` is a *chapter*, and each item is a quiz/exam/past_paper:
+
+```
+entrance/grade_12/biology.json                 # index: chapters -> items
+entrance/grade_12/biology/unit1-quiz.json      # quiz/exam detail (questions)
+```
+
+The app fetches `entrance/grade_<grade>/<subject>.json` based on the student's
+selected grade and subject, groups items by chapter, and downloads each item's
+`download_url` for offline use. `<subject>` follows the same lowercase/underscore
+rule (e.g. `Aptitude` → `aptitude`). See `entrance/grade_12/biology.json` for a
+worked example.
 
 ## Workflow to add/update content
 1. Add or edit the subject index and detail files.

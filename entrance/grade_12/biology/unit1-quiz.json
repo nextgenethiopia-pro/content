@@ -1,0 +1,24 @@
+{
+  "title": "Unit 1 Entrance Questions",
+  "time_limit_minutes": 6,
+  "questions": [
+    {
+      "question": "Which biotechnology process uses microorganisms to break down organic matter?",
+      "options": ["Fermentation", "Distillation", "Filtration", "Crystallization"],
+      "correct_answer": "Fermentation",
+      "explanation": "Fermentation uses microorganisms to convert organic substrates."
+    },
+    {
+      "question": "The introduction of a gene from one organism into another is called:",
+      "options": ["Genetic engineering", "Natural selection", "Pollination", "Respiration"],
+      "correct_answer": "Genetic engineering",
+      "explanation": "Genetic engineering transfers genes between organisms."
+    },
+    {
+      "question": "Which of the following is an application of biology in agriculture?",
+      "options": ["Crop improvement", "Bridge building", "Metal casting", "Weather forecasting"],
+      "correct_answer": "Crop improvement",
+      "explanation": "Biology is applied in agriculture to improve crop yield and resistance."
+    }
+  ]
+}
