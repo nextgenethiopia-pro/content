@@ -1,0 +1,5 @@
+{
+  "version": "2025.07.16.1",
+  "updated": "2025-07-16",
+  "notes": "Bump `version` whenever content changes so the app knows to refresh its cache."
+}

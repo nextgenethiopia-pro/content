@@ -1,0 +1,12 @@
+{
+  "title": "Quiz / Exam / Past paper title",
+  "time_limit_minutes": 10,
+  "questions": [
+    {
+      "question": "Question text?",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "correct_answer": "Option A",
+      "explanation": "Why this answer is correct (optional)."
+    }
+  ]
+}

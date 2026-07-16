@@ -1,0 +1,24 @@
+{
+  "title": "Unit 1 Quiz: Sub-fields of Biology",
+  "time_limit_minutes": 5,
+  "questions": [
+    {
+      "question": "What is the study of living organisms called?",
+      "options": ["Biology", "Chemistry", "Physics", "Geology"],
+      "correct_answer": "Biology",
+      "explanation": "Biology is the natural science that studies life and living organisms."
+    },
+    {
+      "question": "Which sub-field of biology studies plants?",
+      "options": ["Zoology", "Botany", "Microbiology", "Genetics"],
+      "correct_answer": "Botany",
+      "explanation": "Botany is the branch of biology concerned with the study of plants."
+    },
+    {
+      "question": "The study of interactions between organisms and their environment is called:",
+      "options": ["Ecology", "Anatomy", "Physiology", "Taxonomy"],
+      "correct_answer": "Ecology",
+      "explanation": "Ecology studies how organisms interact with each other and their surroundings."
+    }
+  ]
+}

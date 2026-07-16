@@ -1,0 +1,43 @@
+{
+  "subject": "Biology",
+  "grade": "10",
+  "units": [
+    {
+      "unit": "Unit 1: SUB-FIELDS OF BIOLOGY",
+      "items": [
+        {
+          "id": "g10-bio-u1-note-1",
+          "title": "Unit 1 Short Note",
+          "content_type": "short_note",
+          "download_url": "https://raw.githubusercontent.com/nextgenethiopia-pro/content/main/high-school/grade_10/biology/unit1-note.md",
+          "file_format": "md",
+          "free_content": true,
+          "page_count": 4
+        },
+        {
+          "id": "g10-bio-u1-quiz-1",
+          "title": "Unit 1 Quiz",
+          "content_type": "quiz",
+          "download_url": "https://raw.githubusercontent.com/nextgenethiopia-pro/content/main/high-school/grade_10/biology/unit1-quiz.json",
+          "file_format": "json",
+          "free_content": true,
+          "total_questions": 3
+        },
+        {
+          "id": "g10-bio-u1-flash-1",
+          "title": "Unit 1 Flashcards",
+          "content_type": "flashcard",
+          "download_url": "https://raw.githubusercontent.com/nextgenethiopia-pro/content/main/high-school/grade_10/biology/unit1-flashcards.json",
+          "file_format": "json",
+          "free_content": true,
+          "total_cards": 3
+        }
+      ]
+    },
+    { "unit": "Unit 2: PLANTS", "items": [] },
+    { "unit": "Unit 3: BIOCHEMICAL MOLECULES", "items": [] },
+    { "unit": "Unit 4: CELL REPRODUCTION", "items": [] },
+    { "unit": "Unit 5: HUMAN BIOLOGY", "items": [] },
+    { "unit": "Unit 6: ECOLOGICAL INTERACTION", "items": [] }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Flashcard deck title",
+  "cards": [
+    { "front": "Term or question", "back": "Definition or answer" }
+  ]
+}

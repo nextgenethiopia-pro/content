@@ -1,0 +1,25 @@
+{
+  "subject": "SUBJECT NAME",
+  "grade": "GRADE OR SEMESTER",
+  "units": [
+    {
+      "unit": "Unit 1: TITLE (must match structure.txt, using 'Unit N: TITLE')",
+      "items": [
+        {
+          "id": "unique-content-id",
+          "title": "Human-readable title",
+          "content_type": "video | short_note | quiz | exam | flashcard | past_paper",
+          "download_url": "https://... (media file, PDF, or JSON detail file)",
+          "file_format": "mp4 | pdf | json | md",
+          "free_content": true,
+          "duration_seconds": 0,
+          "page_count": 0,
+          "total_questions": 0,
+          "total_cards": 0,
+          "file_size_mb": 0,
+          "year": 0
+        }
+      ]
+    }
+  ]
+}
